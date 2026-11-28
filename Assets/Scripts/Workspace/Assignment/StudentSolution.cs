@@ -176,7 +176,7 @@ namespace Assignment
 
         #region Extra
 
-
+        
         public int[] EX01_FindTargetEnemies(int[] enemyHPs, int mana)
         {
             int[] sortedHPs = (int[])enemyHPs.Clone();
